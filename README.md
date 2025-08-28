@@ -1,63 +1,129 @@
-# CodeIgniter 4 Application Starter
+🧠 Sistem Informasi Klinik Kesehatan Mental
 
-## What is CodeIgniter?
+Dibangun dengan CodeIgniter 4, aplikasi ini dirancang untuk mengelola layanan klinik kesehatan mental mulai dari pendaftaran pasien, manajemen jadwal, rekam medis, hingga laporan administrasi.
 
-CodeIgniter is a PHP full-stack web framework that is light, fast, flexible and secure.
-More information can be found at the [official site](http://codeigniter.com).
+<img width="2559" height="1247" alt="image" src="https://github.com/user-attachments/assets/cddd8c33-6d68-4e51-aa74-b16790f8eccc" />
 
-This repository holds a composer-installable app starter.
-It has been built from the
-[development repository](https://github.com/codeigniter4/CodeIgniter4).
 
-More information about the plans for version 4 can be found in [the announcement](http://forum.codeigniter.com/thread-62615.html) on the forums.
+✨ Fitur Utama
+👨‍💻 Admin
 
-The user guide corresponding to this version of the framework can be found
-[here](https://codeigniter4.github.io/userguide/).
+Manajemen user (Admin, Petugas, Pasien)
 
-## Installation & updates
+Mengatur jadwal dokter/psikolog
 
-`composer create-project codeigniter4/appstarter` then `composer update` whenever
-there is a new release of the framework.
+Laporan keuangan dan kunjungan
 
-When updating, check the release notes to see if there are any changes you might need to apply
-to your `app` folder. The affected files can be copied or merged from
-`vendor/codeigniter4/framework/app`.
+Hak akses penuh terhadap semua fitur
 
-## Setup
+👩‍⚕️ Petugas
 
-Copy `env` to `.env` and tailor for your app, specifically the baseURL
-and any database settings.
+Registrasi pasien baru
 
-## Important Change with index.php
+Input jadwal konsultasi pasien
 
-`index.php` is no longer in the root of the project! It has been moved inside the *public* folder,
-for better security and separation of components.
+Mencatat pembayaran layanan
 
-This means that you should configure your web server to "point" to your project's *public* folder, and
-not to the project root. A better practice would be to configure a virtual host to point there. A poor practice would be to point your web server to the project root and expect to enter *public/...*, as the rest of your logic and the
-framework are exposed.
+Membantu dokter/psikolog mengelola rekam medis
 
-**Please** read the user guide for a better explanation of how CI4 works!
+🧑 Pasien
 
-## Repository Management
+Registrasi akun secara online
 
-We use GitHub issues, in our main repository, to track **BUGS** and to track approved **DEVELOPMENT** work packages.
-We use our [forum](http://forum.codeigniter.com) to provide SUPPORT and to discuss
-FEATURE REQUESTS.
+Melihat jadwal konsultasi
 
-This repository is a "distribution" one, built by our release preparation script.
-Problems with it can be raised on our forum, or as issues in the main repository.
+Melihat riwayat konsultasi & rekam medis
 
-## Server Requirements
+Melakukan pendaftaran konsultasi
 
-PHP version 7.4 or higher is required, with the following extensions installed:
+🛠️ Tech Stack
 
-- [intl](http://php.net/manual/en/intl.requirements.php)
-- [libcurl](http://php.net/manual/en/curl.requirements.php) if you plan to use the HTTP\CURLRequest library
+Framework: CodeIgniter 4 (PHP 8+)
 
-Additionally, make sure that the following extensions are enabled in your PHP:
+Database: MySQL / MariaDB
 
-- json (enabled by default - don't turn it off)
-- [mbstring](http://php.net/manual/en/mbstring.installation.php)
-- [mysqlnd](http://php.net/manual/en/mysqlnd.install.php)
-- xml (enabled by default - don't turn it off)
+Frontend: Bootstrap 5 / Tailwind CSS (opsional)
+
+Auth: CI4 Shield / Custom Auth
+
+📋 Prasyarat
+
+PHP >= 8.0
+
+Composer
+
+MySQL / MariaDB
+
+Git
+
+🚀 Instalasi
+
+Clone repository:
+
+git clone https://github.com/username/ci4-mental-clinic.git
+cd ci4-mental-clinic
+
+
+Install dependency:
+
+composer install
+
+
+Salin file konfigurasi:
+
+cp env .env
+
+
+Sesuaikan database di file .env:
+
+database.default.hostname = localhost
+database.default.database = klinik_db
+database.default.username = root
+database.default.password =
+database.default.DBDriver = MySQLi
+
+
+Migrasi & seeding database:
+
+php spark migrate
+php spark db:seed DatabaseSeeder
+
+
+Jalankan server development:
+
+php spark serve
+
+
+Buka di browser: http://localhost:8080
+
+👤 Role Default (contoh)
+
+Admin
+
+Username: admin
+
+Password: admin
+
+Petugas
+
+Username: petugas
+
+Password: petugas
+
+Pasien
+
+Registrasi akun sendiri melalui halaman pasien
+
+📖 Struktur Folder Penting
+
+app/Controllers → Logika utama (Admin, Petugas, Pasien)
+
+app/Models → Query database
+
+app/Views → Halaman (HTML, template, dll.)
+
+public/ → Asset publik (CSS, JS, gambar)
+
+📝 Lisensi
+
+MIT License – bebas digunakan & dikembangkan.
