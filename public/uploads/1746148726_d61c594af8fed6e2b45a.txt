@@ -1,0 +1,14 @@
+<td colspan="2" style="max-height: 100px">
+    <div style="width: max-content;">
+    <?php
+    $counter = 0;
+    foreach($array_catatan as $catatan){
+        if(empty($data['catatan_tambahan'])){
+            echo "-" ;
+        }
+        if(!empty($catatan)){
+    ?>
+    <div class="d-inline-block text-capitalize me-2"><?php echo $catatan ?>?<br/><?php echo $array_jawaban[$counter] ?></div>
+    <?php $counter++; } } ?>
+    </div>
+</td>

@@ -1,0 +1,139 @@
+CRITICAL - 2024-08-27 06:59:09 --> Undefined index: diagnosa_kejiwaan
+in APPPATH\Views\admin\data_pasien\edit.php on line 100.
+ 1 APPPATH\Views\admin\data_pasien\edit.php(100): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: diagnosa_kejiwaan', 'APPPATH\\Views\\admin\\data_pasien\\edit.php', 100, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\data_pasien\\edit.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('admin/data_pasien/edit', [], true)
+ 5 APPPATH\Controllers\admin\DataPasien.php(81): view('admin/data_pasien/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\DataPasien->edit()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\DataPasien))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')
+CRITICAL - 2024-08-27 07:00:07 --> Undefined index: diagnosa_kejiwaan
+in APPPATH\Views\admin\data_pasien\edit.php on line 100.
+ 1 APPPATH\Views\admin\data_pasien\edit.php(100): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: diagnosa_kejiwaan', 'APPPATH\\Views\\admin\\data_pasien\\edit.php', 100, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\data_pasien\\edit.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('admin/data_pasien/edit', [], true)
+ 5 APPPATH\Controllers\admin\DataPasien.php(81): view('admin/data_pasien/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\DataPasien->edit()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\DataPasien))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')
+CRITICAL - 2024-08-27 07:20:28 --> Undefined index: username
+in APPPATH\Views\admin\home\home.php on line 7.
+ 1 APPPATH\Views\admin\home\home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: username', 'APPPATH\\Views\\admin\\home\\home.php', 7, [])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\home\\home.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('admin/home/home', [], true)
+ 5 APPPATH\Controllers\admin\Home.php(9): view('admin/home/home')
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')
+CRITICAL - 2024-08-27 07:20:32 --> Undefined index: username
+in APPPATH\Views\admin\home\home.php on line 7.
+ 1 APPPATH\Views\admin\home\home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: username', 'APPPATH\\Views\\admin\\home\\home.php', 7, [])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\home\\home.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('admin/home/home', [], true)
+ 5 APPPATH\Controllers\admin\Home.php(9): view('admin/home/home')
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')
+ERROR - 2024-08-27 07:56:35 --> Unknown column 'diagnosa_kejiwaan' in 'field list'
+CRITICAL - 2024-08-27 07:56:35 --> Unknown column 'diagnosa_kejiwaan' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('UPDATE `data_pasien` SET `id_petugas` = \'PET20240419093649944\', `nama_lengkap` = \'vinaz\', `jenis_kelamin` = \'Perempuan\', `tanggal_masuk` = \'2024-04-19\', `diagnosa_kejiwaan` = NULL, `status` = NULL
+WHERE `data_pasien`.`id_pasien` IN (\'PAS20240419093744178\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(695): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `data_pasien` SET `id_petugas` = \'PET20240419093649944\', `nama_lengkap` = \'vinaz\', `jenis_kelamin` = \'Perempuan\', `tanggal_masuk` = \'2024-04-19\', `diagnosa_kejiwaan` = NULL, `status` = NULL
+WHERE `data_pasien`.`id_pasien` IN (\'PAS20240419093744178\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(609): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `data_pasien` SET `id_petugas` = \'PET20240419093649944\', `nama_lengkap` = \'vinaz\', `jenis_kelamin` = \'Perempuan\', `tanggal_masuk` = \'2024-04-19\', `diagnosa_kejiwaan` = NULL, `status` = NULL
+WHERE `data_pasien`.`id_pasien` IN (\'PAS20240419093744178\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2046): CodeIgniter\Database\BaseConnection->query('UPDATE `data_pasien` SET `id_petugas` = :id_petugas:, `nama_lengkap` = :nama_lengkap:, `jenis_kelamin` = :jenis_kelamin:, `tanggal_masuk` = :tanggal_masuk:, `diagnosa_kejiwaan` = :diagnosa_kejiwaan:, `status` = :status:
+WHERE `data_pasien`.`id_pasien` IN :data_pasien.id_pasien:', [...], false)
+ 5 SYSTEMPATH\Model.php(337): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(865): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(692): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Repo\admin\DataPasienRepo.php(54): CodeIgniter\Model->update([...], [...])
+ 9 APPPATH\Controllers\admin\DataPasien.php(73): App\Repo\admin\DataPasienRepo::ubah([...], [...])
+10 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\DataPasien->edit()
+11 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\DataPasien))
+12 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')
+CRITICAL - 2024-08-27 08:51:48 --> Class 'App\Controllers\admin\SweetAlert' not found
+in APPPATH\Controllers\admin\DataRekamMedis.php on line 77.
+ 1 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\DataRekamMedis->edit()
+ 2 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\DataRekamMedis))
+ 3 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')
+ERROR - 2024-08-27 09:09:34 --> Unknown column 'id_rekam_medis' in 'where clause'
+CRITICAL - 2024-08-27 09:09:34 --> Unknown column 'id_rekam_medis' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('SELECT COUNT(*) AS `numrows`
+FROM `data_anamnesis`
+WHERE `id_rekam_medis` = \'REK20240816221901342\'
+OR `id_rekam_medis` = \'REK20240816221901342\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(695): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `data_anamnesis`
+WHERE `id_rekam_medis` = \'REK20240816221901342\'
+OR `id_rekam_medis` = \'REK20240816221901342\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(609): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `data_anamnesis`
+WHERE `id_rekam_medis` = \'REK20240816221901342\'
+OR `id_rekam_medis` = \'REK20240816221901342\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1669): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `data_anamnesis`
+WHERE `id_rekam_medis` = :id_rekam_medis:
+OR `id_rekam_medis` = :id_rekam_medis.1:', [...], false)
+ 5 SYSTEMPATH\Model.php(550): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+ 6 SYSTEMPATH\BaseModel.php(1084): CodeIgniter\Model->countAllResults(false)
+ 7 APPPATH\Controllers\keluarga\DataAnamnesis.php(29): CodeIgniter\BaseModel->paginate(15)
+ 8 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\keluarga\DataAnamnesis->index()
+ 9 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\keluarga\DataAnamnesis))
+10 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')
+CRITICAL - 2024-08-27 09:13:18 --> Undefined index: diagnosa_kejiwaan
+in APPPATH\Views\admin\data_pasien\cetak.php on line 115.
+ 1 APPPATH\Views\admin\data_pasien\cetak.php(115): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: diagnosa_kejiwaan', 'APPPATH\\Views\\admin\\data_pasien\\cetak.php', 115, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\data_pasien\\cetak.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('admin/data_pasien/cetak', [], true)
+ 5 APPPATH\Controllers\admin\DataPasien.php(96): view('admin/data_pasien/cetak', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\DataPasien->cetak()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\DataPasien))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')
+CRITICAL - 2024-08-27 09:13:50 --> Undefined index: id_rekam_medis
+in APPPATH\Views\admin\data_anamnesis\cetak.php on line 116.
+ 1 APPPATH\Views\admin\data_anamnesis\cetak.php(116): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: id_rekam_medis', 'APPPATH\\Views\\admin\\data_anamnesis\\cetak.php', 116, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\data_anamnesis\\cetak.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('admin/data_anamnesis/cetak', [], true)
+ 5 APPPATH\Controllers\admin\DataAnamnesis.php(104): view('admin/data_anamnesis/cetak', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\DataAnamnesis->cetak()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\DataAnamnesis))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')
+CRITICAL - 2024-08-27 09:15:04 --> Undefined index: diagnosa_kejiwaan
+in APPPATH\Views\admin\data_pasien\cetak.php on line 115.
+ 1 APPPATH\Views\admin\data_pasien\cetak.php(115): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: diagnosa_kejiwaan', 'APPPATH\\Views\\admin\\data_pasien\\cetak.php', 115, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\data_pasien\\cetak.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('admin/data_pasien/cetak', [], true)
+ 5 APPPATH\Controllers\admin\DataPasien.php(96): view('admin/data_pasien/cetak', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\DataPasien->cetak()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\DataPasien))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')

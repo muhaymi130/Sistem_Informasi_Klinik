@@ -1,0 +1,2 @@
+Bower/* = Sweatalert
+data/* = assets

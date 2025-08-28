@@ -1,0 +1,20 @@
+ERROR - 2025-07-15 20:00:20 --> Cannot delete or update a parent row: a foreign key constraint fails (`db_meli`.`data_pembayaran`, CONSTRAINT `fk_data_pembayaran_pasien` FOREIGN KEY (`id_rekam_medis`) REFERENCES `data_rekam_medis` (`id_rekam_medis`))
+CRITICAL - 2025-07-15 20:00:20 --> Cannot delete or update a parent row: a foreign key constraint fails (`db_meli`.`data_pembayaran`, CONSTRAINT `fk_data_pembayaran_pasien` FOREIGN KEY (`id_rekam_medis`) REFERENCES `data_rekam_medis` (`id_rekam_medis`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('DELETE FROM `data_rekam_medis`
+WHERE `id_rekam_medis` IN (\'REK20250429225338822\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(695): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `data_rekam_medis`
+WHERE `id_rekam_medis` IN (\'REK20250429225338822\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(609): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `data_rekam_medis`
+WHERE `id_rekam_medis` IN (\'REK20250429225338822\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2358): CodeIgniter\Database\BaseConnection->query('DELETE FROM `data_rekam_medis`
+WHERE `id_rekam_medis` IN :id_rekam_medis:', [...], false)
+ 5 SYSTEMPATH\Model.php(400): CodeIgniter\Database\BaseBuilder->delete()
+ 6 SYSTEMPATH\BaseModel.php(963): CodeIgniter\Model->doDelete([...], false)
+ 7 APPPATH\Repo\admin\DataRekamMedisRepo.php(80): CodeIgniter\BaseModel->delete([...])
+ 8 APPPATH\Controllers\admin\DataRekamMedis.php(133): App\Repo\admin\DataRekamMedisRepo::hapus('REK20250429225338822')
+ 9 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\DataRekamMedis->hapus('REK20250429225338822')
+10 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\DataRekamMedis))
+11 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')

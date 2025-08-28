@@ -1,0 +1,44 @@
+ERROR - 2025-04-27 00:01:26 --> Email: sendWithSmtp throwed stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed
+ERROR - 2025-04-27 00:05:15 --> Email: sendWithSmtp throwed stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed
+ERROR - 2025-04-27 00:05:29 --> Email: sendWithSmtp throwed stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed
+ERROR - 2025-04-27 00:06:10 --> Email: sendWithSmtp throwed stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed
+ERROR - 2025-04-27 00:06:21 --> Email: sendWithSmtp throwed stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed
+ERROR - 2025-04-27 00:16:05 --> Email: sendWithSmtp throwed fsockopen(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed
+ERROR - 2025-04-27 00:19:26 --> Email: sendWithSmtp throwed fsockopen(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed
+ERROR - 2025-04-27 00:21:37 --> Email: sendWithSmtp throwed fsockopen(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed
+ERROR - 2025-04-27 00:25:53 --> Email: sendWithSmtp throwed stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed
+ERROR - 2025-04-27 00:47:51 --> Email: sendWithSmtp throwed stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed
+CRITICAL - 2025-04-27 01:43:56 --> Undefined index: id_berita_acara_pengiriman_penderita_pulang
+in APPPATH\Views\admin\data_pasien\v_keluarga.php on line 106.
+ 1 APPPATH\Views\admin\data_pasien\v_keluarga.php(106): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: id_berita_acara_pengiriman_penderita_pulang', 'APPPATH\\Views\\admin\\data_pasien\\v_keluarga.php', 106, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\data_pasien\\v_keluarga.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('admin/data_pasien/v_keluarga', [], true)
+ 5 APPPATH\Controllers\admin\DataPasien.php(97): view('admin/data_pasien/v_keluarga', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\DataPasien->keluarga()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\DataPasien))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')
+CRITICAL - 2025-04-27 01:44:00 --> Undefined index: id_berita_acara_pengiriman_penderita_pulang
+in APPPATH\Views\admin\data_pasien\v_keluarga.php on line 106.
+ 1 APPPATH\Views\admin\data_pasien\v_keluarga.php(106): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: id_berita_acara_pengiriman_penderita_pulang', 'APPPATH\\Views\\admin\\data_pasien\\v_keluarga.php', 106, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\data_pasien\\v_keluarga.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('admin/data_pasien/v_keluarga', [], true)
+ 5 APPPATH\Controllers\admin\DataPasien.php(97): view('admin/data_pasien/v_keluarga', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\DataPasien->keluarga()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\DataPasien))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')

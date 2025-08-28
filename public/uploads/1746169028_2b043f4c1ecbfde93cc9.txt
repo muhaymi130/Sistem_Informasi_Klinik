@@ -1,0 +1,4 @@
+ALTER TABLE `data_berita_acara` MODIFY COLUMN `tanggal_dibuat` DATE;
+ALTER TABLE `data_berita_acara_pengiriman_penderita_pulang` MODIFY COLUMN `tanggal_dibuat` DATE;
+ALTER TABLE `data_anamnesis` MODIFY COLUMN `tanggal_dibuat` DATE;
+ALTER TABLE `data_rekam_medis` MODIFY COLUMN `tanggal_dibuat` DATE;

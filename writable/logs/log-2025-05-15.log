@@ -1,0 +1,17 @@
+ERROR - 2025-05-15 18:11:46 --> Duplicate entry '029383' for key 'PRIMARY'
+CRITICAL - 2025-05-15 18:11:46 --> Duplicate entry '029383' for key 'PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('INSERT INTO `data_pasien` (`id_pasien`, `id_petugas`, `nama_lengkap`, `jenis_kelamin`, `tanggal_masuk`) VALUES (\'029383\', \'PET20250428095524933\', \'kirana\', \'Laki - Laki\', \'2025-05-15\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(695): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `data_pasien` (`id_pasien`, `id_petugas`, `nama_lengkap`, `jenis_kelamin`, `tanggal_masuk`) VALUES (\'029383\', \'PET20250428095524933\', \'kirana\', \'Laki - Laki\', \'2025-05-15\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(609): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `data_pasien` (`id_pasien`, `id_petugas`, `nama_lengkap`, `jenis_kelamin`, `tanggal_masuk`) VALUES (\'029383\', \'PET20250428095524933\', \'kirana\', \'Laki - Laki\', \'2025-05-15\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1904): CodeIgniter\Database\BaseConnection->query('INSERT INTO `data_pasien` (`id_pasien`, `id_petugas`, `nama_lengkap`, `jenis_kelamin`, `tanggal_masuk`) VALUES (:id_pasien:, :id_petugas:, :nama_lengkap:, :jenis_kelamin:, :tanggal_masuk:)', [...], false)
+ 5 SYSTEMPATH\Model.php(278): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(738): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(666): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Repo\admin\DataPasienRepo.php(48): CodeIgniter\Model->insert([...])
+ 9 APPPATH\Controllers\admin\DataPasien.php(43): App\Repo\admin\DataPasienRepo::simpan([...])
+10 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\DataPasien->tambah()
+11 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\DataPasien))
+12 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')

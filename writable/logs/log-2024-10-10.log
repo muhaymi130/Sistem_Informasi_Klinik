@@ -1,0 +1,40 @@
+CRITICAL - 2024-10-10 08:20:49 --> syntax error, unexpected '}'
+in APPPATH\Views\admin\data_anamnesis\tampil.php on line 133.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('admin/data_anamnesis/tampil', [], true)
+ 3 APPPATH\Controllers\admin\DataAnamnesis.php(28): view('admin/data_anamnesis/tampil', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\DataAnamnesis->index()
+ 5 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\DataAnamnesis))
+ 6 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')
+CRITICAL - 2024-10-10 08:42:38 --> Undefined index: catatan_tambahan
+in APPPATH\Views\admin\data_pembayaran\tampil.php on line 87.
+ 1 APPPATH\Views\admin\data_pembayaran\tampil.php(87): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: catatan_tambahan', 'APPPATH\\Views\\admin\\data_pembayaran\\tampil.php', 87, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\data_pembayaran\\tampil.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('admin/data_pembayaran/tampil', [], true)
+ 5 APPPATH\Controllers\admin\DataPembayaran.php(31): view('admin/data_pembayaran/tampil', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\DataPembayaran->index()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\DataPembayaran))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')
+CRITICAL - 2024-10-10 08:47:36 --> syntax error, unexpected end of file
+in APPPATH\Views\admin\data_anamnesis\tampil.php on line 174.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('admin/data_anamnesis/tampil', [], true)
+ 3 APPPATH\Controllers\admin\DataAnamnesis.php(28): view('admin/data_anamnesis/tampil', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\DataAnamnesis->index()
+ 5 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\DataAnamnesis))
+ 6 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')
+CRITICAL - 2024-10-10 14:13:15 --> Invalid argument supplied for foreach()
+in APPPATH\Controllers\admin\DataAnamnesis.php on line 38.
+ 1 APPPATH\Controllers\admin\DataAnamnesis.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH\\Controllers\\admin\\DataAnamnesis.php', 38, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\DataAnamnesis->tambah()
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\DataAnamnesis))
+ 4 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')

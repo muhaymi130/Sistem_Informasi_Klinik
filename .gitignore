@@ -1,0 +1,15 @@
+/$data['id_anggota_keluarga']
+/$data['username']
+/.env
+/db_meli.sql
+/env
+/first()
+/getPostGet('password')
+/getPostGet('username')
+/keluarga
+/password_sama($password
+/set($ses_data)
+/setFlashdata('error'
+/to(route_to('admin.home'))
+/to(route_to('keluarga.login'))
+/TRUE

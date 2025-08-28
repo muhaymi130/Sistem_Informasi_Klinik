@@ -1,0 +1,48 @@
+CRITICAL - 2024-09-03 02:39:35 --> Undefined index: id_rekam_medis
+in APPPATH\Views\admin\data_berita_acara_pengiriman_penderita_pulang\tampil.php on line 99.
+ 1 APPPATH\Views\admin\data_berita_acara_pengiriman_penderita_pulang\tampil.php(99): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: id_rekam_medis', 'APPPATH\\Views\\admin\\data_berita_acara_pengiriman_penderita_pulang\\tampil.php', 99, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\data_berita_acara_pengiriman_penderita_pulang\\tampil.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('admin/data_berita_acara_pengiriman_penderita_pulang/tampil', [], true)
+ 5 APPPATH\Controllers\admin\DataBeritaAcaraPengirimanPenderitaPulang.php(28): view('admin/data_berita_acara_pengiriman_penderita_pulang/tampil', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\DataBeritaAcaraPengirimanPenderitaPulang->index()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\DataBeritaAcaraPengirimanPenderitaPulang))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')
+CRITICAL - 2024-09-03 02:41:13 --> Undefined index: id_rekam_medis
+in APPPATH\Views\admin\data_berita_acara_pengiriman_penderita_pulang\detail.php on line 48.
+ 1 APPPATH\Views\admin\data_berita_acara_pengiriman_penderita_pulang\detail.php(48): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: id_rekam_medis', 'APPPATH\\Views\\admin\\data_berita_acara_pengiriman_penderita_pulang\\detail.php', 48, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\data_berita_acara_pengiriman_penderita_pulang\\detail.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('admin/data_berita_acara_pengiriman_penderita_pulang/detail', [], true)
+ 5 APPPATH\Controllers\admin\DataBeritaAcaraPengirimanPenderitaPulang.php(128): view('admin/data_berita_acara_pengiriman_penderita_pulang/detail', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\DataBeritaAcaraPengirimanPenderitaPulang->detail()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\DataBeritaAcaraPengirimanPenderitaPulang))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')
+CRITICAL - 2024-09-03 03:06:13 --> Undefined index: id_rekam_medis
+in APPPATH\Views\admin\data_berita_acara\cetak.php on line 103.
+ 1 APPPATH\Views\admin\data_berita_acara\cetak.php(103): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: id_rekam_medis', 'APPPATH\\Views\\admin\\data_berita_acara\\cetak.php', 103, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\data_berita_acara\\cetak.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('admin/data_berita_acara/cetak', [], true)
+ 5 APPPATH\Controllers\admin\DataBeritaAcara.php(94): view('admin/data_berita_acara/cetak', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\DataBeritaAcara->cetak()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\DataBeritaAcara))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')
+CRITICAL - 2024-09-03 03:08:31 --> Undefined index: id_rekam_medis
+in APPPATH\Views\admin\data_berita_acara_pengiriman_penderita_pulang\cetak.php on line 101.
+ 1 APPPATH\Views\admin\data_berita_acara_pengiriman_penderita_pulang\cetak.php(101): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: id_rekam_medis', 'APPPATH\\Views\\admin\\data_berita_acara_pengiriman_penderita_pulang\\cetak.php', 101, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\data_berita_acara_pengiriman_penderita_pulang\\cetak.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('admin/data_berita_acara_pengiriman_penderita_pulang/cetak', [], true)
+ 5 APPPATH\Controllers\admin\DataBeritaAcaraPengirimanPenderitaPulang.php(94): view('admin/data_berita_acara_pengiriman_penderita_pulang/cetak', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\admin\DataBeritaAcaraPengirimanPenderitaPulang->cetak()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\DataBeritaAcaraPengirimanPenderitaPulang))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(43): require_once('FCPATH\\index.php')
